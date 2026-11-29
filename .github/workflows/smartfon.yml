@@ -8,7 +8,8 @@ jobs:
     steps:
       - name: Распаковать проект
         run: |
-          base64 -d > payload.zip <<'PAYLOAD_END'
+          set -e
+          tr -d '\r ' > payload.b64 <<'PAYLOAD_END'
           UEsDBBQAAAAIALdhcF2nj/2VfQIAAAQEAAAUAAAAdHYzNC1waG9uZS9SRUFETUUubWRVU0tuE0EQ3fsUJWXjiDAWclbeBRYgRUi5QTT2tJ0m
           zsxoPkZk5dh8hbEhsGABiuAEg4mx46/ECbqvkJPwqmYCQZbaPdWvXlW9qtoi892cU3WXrrufyPbMxCzMxD43a7MqlcxXk8E2M2OzgmVCZmO7
           +Fzg4xegK9wnVN4Pkrb26Q49CE7CIFa4PVaedqvbDujtB7MEMrMjMj/hnoF9BtY1WNkoQZcm2yF7Jve5WdgRPAqfDcJlgh3aNzemDK9I1Q5I
@@ -847,4 +848,4 @@ jobs:
           3t/wqgtfFlEbg6j6XRAgZLWIA6eWvsx2IGOraKFK0RBEkGKCAPm2+WQ/Sikv6OgG468Rk3noOSOETzaPVc/R5evp3DcbL1jDmSTgnPVenjWL
           cnDOkTHmtTJ/nmSFFiBqeJnWdkVvC3QO0Lo8TURvvXbt2l4URVEcxx32yQCmNghmdjwzwuRJCCEUEQlrbcnMuw0bG21vb/c6neRxa8VTxpTv
           vHHj1vedOnXq8YmjoV90YbE144OZvUd/liVfPnXq1B2F5TCzIwZT9Z4JeFsSu8qOTALaeo9hZkBKBZqfapj8/SZezbOpb8NwZFmG3Z2dR5Mk
-          e9Ply5efiaJIJUnS8mNtdTVWojGG9TgGp688z6UQQlbj3v+BH/iB8Ze//OWgxZD
+          e9Ply5efiaJIJUnS8mNtdTVWojGG9TgGp688z6UQQlbj
